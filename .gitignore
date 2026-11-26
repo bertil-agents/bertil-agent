@@ -1,0 +1,9 @@
+# IDE
+/.idea/
+/*.iml
+
+# Java Output
+/out/
+
+# Claude Code transcripts
+/logs/*.txt
